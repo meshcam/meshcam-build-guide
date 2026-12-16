@@ -34,10 +34,12 @@ The chapters run in build order, and the order is deliberate:
 2. [Battery and solar](battery-and-solar.md). Fit the cell first and let the
    sun charge it. The board is not USB-powered; USB is an optional top-up,
    not the first step.
-3. [First boot](first-boot.md). Plug in the modules, insert the card, and
+3. [Gateway](gateway.md). While the cell charges, set up the gateway at the
+   house so the node has something to join.
+4. [First boot](first-boot.md). Plug in the modules, insert the card, and
    watch the node join the mesh.
-4. [Deploying](deploying.md). Drill the box, seal it, mount it.
-5. [Troubleshooting](troubleshooting.md). What the lights mean, and the few
+5. [Deploying](deploying.md). Drill the box, seal it, mount it.
+6. [Troubleshooting](troubleshooting.md). What the lights mean, and the few
    things that go wrong.
 
 ## If you get stuck

@@ -40,6 +40,7 @@ CHAPTERS = [
     ("index", "Start here"),
     ("parts", "Parts list"),
     ("battery-and-solar", "Battery and solar"),
+    ("gateway", "Gateway"),
     ("first-boot", "First boot"),
     ("deploying", "Deploying"),
     ("troubleshooting", "Troubleshooting"),
